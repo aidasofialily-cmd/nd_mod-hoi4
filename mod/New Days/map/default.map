@@ -1,0 +1,12 @@
+max_provinces = 4
+provinces = "map/provinces.bmp"
+definitions = "map/definition.csv"
+strategic_regions = "map/strategicregions"
+continents = "map/continent.txt"
+terrain_definition = "map/terrain.txt"
+topology = "map/topology.bmp"
+world_normal = "map/world_normal.bmp"
+rivers = "map/rivers.bmp"
+heightmap = "map/heightmap.bmp"
+trees = "map/trees.positions"
+mountains = "map/mountains.positions"
